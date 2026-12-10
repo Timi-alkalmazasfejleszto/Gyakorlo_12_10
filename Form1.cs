@@ -37,6 +37,7 @@ namespace Gyakorlo_12_10
             if (cmbCategory.SelectedItem == null) 
             {
                 MessageBox.Show("Hiba! Jeleníts meg egy kategóriát!");
+                return;
             }
 
         }
